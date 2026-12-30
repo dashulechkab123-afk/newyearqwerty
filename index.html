@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наша маленькая история ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="subtitle">A LITTLE WORLD FOR TWO</div>
+        <h1>Наша маленькая история ♡</h1>
+        <p>Дашуля & Лёнечка</p>
+    </header>
+
+    <main class="game-container">
+
+        <div class="game-top">
+            <span>🌙 Вечер · 2026</span>
+            <span id="location">Наш маленький мир</span>
+        </div>
+
+        <div class="game-window">
+            <canvas id="gameCanvas" width="480" height="270"></canvas>
+
+            <div class="interaction" id="interaction">
+                Нажми E, чтобы взаимодействовать
+            </div>
+        </div>
+
+        <div class="game-bottom">
+            <span>WASD / ← ↑ ↓ → — движение Дашули</span>
+            <span>Лёнечка следует рядом ♡</span>
+            <span>E — взаимодействие</span>
+            <button id="musicToggle" class="music-button" type="button" hidden>♫ Включить музыку</button>
+        </div>
+
+    </main>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button id="closeModal">×</button>
+            <div id="modalIcon">♡</div>
+            <h2 id="modalTitle"></h2>
+            <div id="modalDate"></div>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
